@@ -1,0 +1,16 @@
+{
+  "name": "shopper-relay",
+  "version": "1.0.0",
+  "description": "Streaming relay for ShopperAI using Perplexity API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
